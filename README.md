@@ -12,7 +12,7 @@ I'm also exploring **embedded systems, electronics and robotics**—especially p
 - 🌍 Open to remote work and relocation
 - ⚡ I still want a cybernetic arm and a motorcycle from *Akira*
 
-[Portfolio](https://kimovchanin.github.io/) · [LinkedIn](https://www.linkedin.com/in/igor-kondratiuk/) · [Email](mailto:kondr2004k@gmail.com)
+[Website](https://www.kimovchanin.work/) · [KIMOVOLT LAB](https://kimovolt.com/) · [NoiseKey](https://cinemigo.xyz/) · [Portfolio](https://kimovchanin.github.io/) · [LinkedIn](https://www.linkedin.com/in/igor-kondratiuk/) · [Email](mailto:kondr2004k@gmail.com)
 
 <br clear="right" />
 
@@ -38,6 +38,9 @@ I'm also exploring **embedded systems, electronics and robotics**—especially p
 
 | Project | What it explores | Stack |
 | --- | --- | --- |
+| [KIMOVOLT LAB](https://kimovolt.com/) · [GitHub](https://github.com/KIMovchanin/kimovolt) | Interactive online electronics laboratory with live SPICE circuit simulator, oscilloscope, multimeter, Arduino & ESP32 projects. | TypeScript, React, Vite, Go |
+| [NoiseKey](https://cinemigo.xyz/) · private repository | Client-side cryptographic password generator (Web Crypto CSPRNG + HKDF-SHA256) with live Twitch acoustic chaos & Peak dBFS metering. | Go, Web Crypto API, SVG/Canvas |
+| [KIMovchanin Studio](https://www.kimovchanin.work/) · private repository | Personal developer & STEM teaching studio website with bilingual RU/EN showcase and Telegram-connected application workflow. | TypeScript, React, Next.js, SQLite |
 | [Go Vacancy Parser](https://github.com/KIMovchanin/go-vacancy-radar) | Collects and filters Go vacancies, stores results and sends Telegram alerts. | Go, PostgreSQL, Docker, GitHub Actions |
 | [KnowledgeOps](https://github.com/KIMovchanin/knowledge_ops) | Educational, local-first RAG playground for asking questions about documents; the fuller stack is experimental. | Go, Python, FastAPI, Ollama, Qdrant, Docker |
 | [NeonQuotes](https://github.com/KIMovchanin/quote-site-on-django) | A web app for weighted random quotes, voting, rankings and CSV imports. | Python, Django, SQLite |
@@ -71,7 +74,7 @@ These are personal or educational projects, distinct from my commercial employme
 
 ## Find me online
 
-[Telegram](https://t.me/KIMovchanin) · [LinkedIn](https://www.linkedin.com/in/igor-kondratiuk/) · [Portfolio](https://kimovchanin.github.io/) · [Kaggle](https://www.kaggle.com/kimovchanin) · [Instagram](https://www.instagram.com/kim_ovchanin/) · [X / Twitter](https://twitter.com/kim_7_8) · [Facebook](https://www.facebook.com/kimovchanin)
+[Website](https://www.kimovchanin.work/) · [KIMOVOLT LAB](https://kimovolt.com/) · [NoiseKey](https://cinemigo.xyz/) · [Telegram](https://t.me/KIMovchanin) · [LinkedIn](https://www.linkedin.com/in/igor-kondratiuk/) · [Portfolio](https://kimovchanin.github.io/) · [Kaggle](https://www.kaggle.com/kimovchanin) · [Instagram](https://www.instagram.com/kim_ovchanin/) · [X / Twitter](https://twitter.com/kim_7_8) · [Facebook](https://www.facebook.com/kimovchanin)
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=KIMovchanin&show_icons=true&count_private=true&title_color=FF8C00&text_color=00FF00&icon_color=0891b2&bg_color=1c1917&hide_border=true" alt="KIMovchanin's GitHub stats" height="180" />
